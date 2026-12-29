@@ -42,6 +42,19 @@
         ]
       },
       {
+        "tab": "Compliance",
+        "groups": [
+          {
+            "group": "Get started",
+            "pages": []
+          },
+          {
+            "group": "Guides",
+            "pages": []
+          }
+        ]
+      },
+      {
         "tab": "API reference",
         "openapi": "https://edge.sterndesk.com/api/openapi.yaml"
       }
