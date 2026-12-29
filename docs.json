@@ -46,11 +46,19 @@
         "groups": [
           {
             "group": "Get started",
-            "pages": []
+            "pages": [
+              "compliance/introduction",
+              "compliance/core-concepts"
+            ]
           },
           {
             "group": "Guides",
-            "pages": []
+            "pages": [
+              "compliance/enroll-a-worker",
+              "compliance/build-a-checklist",
+              "compliance/publish-a-project",
+              "compliance/read-results"
+            ]
           }
         ]
       },
