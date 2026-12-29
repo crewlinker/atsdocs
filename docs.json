@@ -13,58 +13,73 @@
   },
   "favicon": "/assets/icon.svg",
   "navigation": {
-    "tabs": [
+    "products": [
       {
-        "tab": "Guides",
-        "groups": [
+        "product": "Recruit",
+        "icon": "users",
+        "description": "Find and hire people",
+        "tabs": [
           {
-            "group": "Get started",
-            "pages": [
-              "introduction",
-              "quickstart",
-              "authentication"
+            "tab": "Guides",
+            "groups": [
+              {
+                "group": "Get started",
+                "pages": [
+                  "introduction",
+                  "quickstart",
+                  "authentication",
+                  "index"
+                ]
+              },
+              {
+                "group": "API overview",
+                "pages": [
+                  "api-reference/overview"
+                ]
+              },
+              {
+                "group": "MCP",
+                "pages": [
+                  "mcp-overview",
+                  "connect-to-claude",
+                  "connect-to-chat-gpt"
+                ]
+              }
             ]
           },
           {
-            "group": "API overview",
-            "pages": [
-              "api-reference/overview"
-            ]
-          },
-          {
-            "group": "MCP",
-            "pages": [
-              "mcp-overview",
-              "connect-to-claude",
-              "connect-to-chat-gpt"
-            ]
+            "tab": "API reference",
+            "openapi": "https://edge.sterndesk.com/api/openapi.yaml"
           }
         ]
       },
       {
-        "tab": "Compliance",
-        "groups": [
+        "product": "Compliance",
+        "icon": "list-check",
+        "description": "Check workers against project rules",
+        "tabs": [
           {
-            "group": "Get started",
-            "pages": [
-              "compliance/introduction",
-              "compliance/core-concepts"
-            ]
-          },
-          {
-            "group": "Guides",
-            "pages": [
-              "compliance/enroll-a-worker",
-              "compliance/build-a-checklist",
-              "compliance/publish-a-project",
-              "compliance/read-results"
+            "tab": "Guides",
+            "groups": [
+              {
+                "group": "Get started",
+                "pages": [
+                  "compliance/introduction",
+                  "compliance/core-concepts"
+                ]
+              },
+              {
+                "group": "Guides",
+                "pages": [
+                  "compliance/enroll-a-worker",
+                  "compliance/build-a-checklist",
+                  "compliance/publish-a-project",
+                  "compliance/read-results"
+                ]
+              }
             ]
           }
         ]
-      },
-      {
-        "tab": "API reference",
-        "openapi": "https://edge.sterndesk.com/api/openapi.yaml"
       }
     ]
   },
