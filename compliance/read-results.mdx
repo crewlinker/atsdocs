@@ -13,6 +13,10 @@ In **Projects**, the **Workers ready** column shows how many workers are ready i
 
 A worker is ready when they pass all required checks. Optional checks don't affect this. If required checks failed, the status shows how many, such as **1 failed**.
 
+<Frame>
+  ![Project page with the status of each worker, two ready and one with a failed check](/images/compliance/project-results.png)
+</Frame>
+
 ### See a worker's checks
 
 Click a worker in the project to open their checks:
@@ -21,11 +25,19 @@ Click a worker in the project to open their checks:
 - **Optional, missing:** optional checks with no proof in the worker's files. They don't stop the worker from being ready.
 - **Passed:** checks the worker passed.
 
+<Frame>
+  ![A worker's checks grouped into failed, optional and passed](/images/compliance/worker-checks.png)
+</Frame>
+
 ### Check the evidence
 
 Open a check to see the reason for the result and the parts of the documents it is based on. Click **Open original** to view the full document.
 
 For a certificate check, you also see the details of the certificate that was found, such as its title, holder, issuer and expiry date.
+
+<Frame>
+  ![Failed certificate check with the evidence on the left and the verdict on the right](/images/compliance/check-result.png)
+</Frame>
 
 <Warning>
   Results are produced by AI. Check the evidence before you make a decision about a worker.
@@ -33,7 +45,7 @@ For a certificate check, you also see the details of the certificate that was fo
 
 ### Understand confidence
 
-The confidence score shows how clearly the evidence supports the result. **Low confidence** means that a second AI review found the evidence unclear. Open the check to read why, and look at the document yourself before you rely on the result.
+The confidence score shows how clearly the evidence supports the result. A score below 60% is shown as **Low confidence**. It means that a second AI review found the evidence unclear. Open the check to read why, and look at the document yourself before you rely on the result.
 
 ### Fix a failed check
 
